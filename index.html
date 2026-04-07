@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZEAL EFFECT – Student Portal</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ① NEWS TICKER BAR -->
+  <div class="top-ticker">
+    <div class="ticker-label">Latest News</div>
+    <div class="ticker-wrap">
+      <div class="ticker-items">
+        <span><strong>30 July 2026</strong>2026 Graduation Event Information</span>
+        <span>&#8226;</span>
+        <span><strong>New:</strong>Student Portal Now Open for 2026 Registrations</span>
+        <span>&#8226;</span>
+        <span><strong>Online:</strong>Visit Your Online Campus 24/7</span>
+        <span>&#8226;</span>
+        <span><strong>Support:</strong>Log a Support Ticket via the Student Portal</span>
+        <!-- Duplicate for seamless loop -->
+        <span><strong>30 July 2026</strong>2026 Graduation Event Information</span>
+        <span>&#8226;</span>
+        <span><strong>New:</strong>Student Portal Now Open for 2026 Registrations</span>
+        <span>&#8226;</span>
+        <span><strong>Online:</strong>Visit Your Online Campus 24/7</span>
+        <span>&#8226;</span>
+        <span><strong>Support:</strong>Log a Support Ticket via the Student Portal</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ② SECONDARY BAR (email + social) -->
+  <div class="top-bar2">
+    <div class="tb-email">
+      <i class="fa fa-envelope"></i>
+      info@zealeffect.co.za
+    </div>
+    <div class="tb-social">
+      <span>Follow Us</span>
+      <a href="#"><i class="fab fa-whatsapp"></i></a>
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-google-plus-g"></i></a>
+      <a href="#"><i class="fab fa-youtube"></i></a>
+      <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-pinterest-p"></i></a>
+    </div>
+  </div>
+
+  <!-- ③ MAIN HEADER (logo + call + login) -->
+  <div class="main-header">
+    <div class="logo-wrap">
+      <div class="logo-box">
+        <img src="LOGO.png" alt="ZEAL EFFECT Logo" style="width: 100%; height: auto;">
+      </div>
+      <div class="logo-text-block">
+        <div class="rev-line">ZEAL EFFECT</div>
+        <div class="rev-media">STUDIO</div>
+        <div class="rev-sub">Creative Excellence Studio</div>
+      </div>
+    </div>
+
+    <div class="header-right">
+      <div class="call-box">
+        <div class="call-icon"><i class="fa fa-phone"></i></div>
+        <div class="call-info">
+          <small>Call Us</small>
+          <strong>+27 60 955 6679</strong>
+        </div>
+      </div>
+      <a href="#" class="btn-login-header">Login</a>
+    </div>
+  </div>
+
+  <!-- ④ STICKY NAVBAR -->
+  <nav class="navbar">
+    <ul class="nav-inner">
+
+      <li class="hl-pink">
+        <a href="#">User Login <i class="fa fa-caret-down"></i></a>
+        <ul class="sub-menu">
+          <li><a href="#">Staff Login</a></li>
+          <li><a href="#">Student Login</a></li>
+          <li><a href="#">Parent Login</a></li>
+        </ul>
+      </li>
+
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Online Registration</a></li>
+
+      <li class="hl-pink">
+        <a href="#">Current Students <i class="fa fa-caret-down"></i></a>
+        <ul class="sub-menu">
+          <li><a href="#">My Results</a></li>
+          <li><a href="#">Time Table</a></li>
+          <li><a href="#">Assignments</a></li>
+          <li><a href="#">Study Material</a></li>
+          <li><a href="#">Online Exams</a></li>
+        </ul>
+      </li>
+
+      <li>
+        <a href="#">Alumni <i class="fa fa-caret-down"></i></a>
+        <ul class="sub-menu">
+          <li><a href="#">Alumni Network</a></li>
+          <li><a href="#">Graduate Gallery</a></li>
+        </ul>
+      </li>
+
+      <li>
+        <a href="#">Contact Us <i class="fa fa-caret-down"></i></a>
+        <ul class="sub-menu">
+          <li><a href="#">General Enquiry</a></li>
+          <li><a href="#">Support Ticket</a></li>
+          <li><a href="#">Complain</a></li>
+        </ul>
+      </li>
+
+      <li class="hl-grey">
+        <a href="#">Student Email <i class="fa fa-caret-down"></i></a>
+        <ul class="sub-menu">
+          <li><a href="#">Access Webmail</a></li>
+          <li><a href="#">Setup Guide</a></li>
+        </ul>
+      </li>
+
+   
+
+    </ul>
+  </nav>
+
+  <!-- ⑤ HERO SLIDER -->
+  <div class="hero-slider">
+
+    <!-- Slide 1: Studio photo – "Leader in Music & Media" -->
+    <div class="slide slide-1 active">
+      <div class="slide-1-text">
+        <h2>Leader in<br>Music &amp; Media<br>Education</h2>
+      </div>
+    </div>
+
+    <!-- Slide 2: Graduates photo + red diagonal panel -->
+    <div class="slide slide-2">
+      <div class="slide-photo"></div>
+      <div class="slide-text">
+        <h2>EXPANDING<br>OPORTUNITIES</h2>
+        <p>Login and Get Started</p>
+      </div>
+    </div>
+
+    <button class="slider-arrow prev">&#8249;</button>
+    <button class="slider-arrow next">&#8250;</button>
+
+  </div>
+
+  <!-- ⑥ PORTAL QUICK LINKS BAR -->
+  <div class="portal-bar">
+    <a href="#" class="portal-item">
+      <div class="p-icon"><i class="fa fa-graduation-cap"></i></div>
+      <div class="p-info">
+        <strong>MyRevolution Portal</strong>
+        <span>Login to View Academic Content</span>
+      </div>
+    </a>
+    <a href="#" class="portal-item">
+      <div class="p-icon"><i class="fa fa-book-open"></i></div>
+      <div class="p-info">
+        <strong>Online Learning</strong>
+        <span>Visit your Online Campus</span>
+      </div>
+    </a>
+    <a href="#" class="portal-item">
+      <div class="p-icon"><i class="fa fa-headset"></i></div>
+      <div class="p-info">
+        <strong>Student Support</strong>
+        <span>Log in Support Ticket</span>
+      </div>
+    </a>
+  </div>
+
+  <!-- ⑦ WELCOME CONTENT -->
+  <div class="content-wrap">
+    <h2>Welcome to ZEAL EFFECT Portal</h2>
+    <p>
+      ZEAL EFFECT is a Creative Excellence Studio dedicated to producing high-quality digital content and creative solutions.
+      We are committed to delivering exceptional service and innovative solutions to our clients.
+      Our team of experienced professionals is dedicated to bringing your creative vision to life.
+      Contact us today to learn more about our services and how we can help elevate your brand.
+    </p>
+
+    <em>The Student Portal has the following features</em>
+    <ol>
+      <li>Applying online</li>
+      <li>Results</li>
+      <li>Time Table</li>
+      <li>Assignments</li>
+      <li>Study Material</li>
+      <li>Account Enquiry</li>
+      <li>Edit Personal Edits</li>
+      <li>Change Password</li>
+      <li>Online Exams</li>
+    </ol>
+
+    <p class="access-note">
+      Should you wish to access the Portal, <a href="#">Please Request an Access Here</a>
+    </p>
+  </div>
+
+  <!-- ⑧ FOOTER -->
+  <footer>
+    <div class="footer-inner">
+
+      <!-- Top: Links / Follow Us -->
+      <div class="footer-top">
+
+        <div class="footer-col">
+          <h3>Links</h3>
+          <div class="footer-links-grid">
+            <a href="#">Staff Login</a>
+            <a href="#">Student Login</a>
+            <a href="#">Parent Login</a>
+            <a href="#">School Website</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>Follow Us</h3>
+          <div class="social-icons">
+            <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" title="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Contact row -->
+      <div class="footer-contact-row">
+
+        <div class="contact-block">
+          <div class="c-icon"><i class="fa fa-phone"></i></div>
+          <div class="c-divider"></div>
+          <div class="c-text">
+            <strong>Contact</strong>
+            <span>+27 60 955 6679</span>
+          </div>
+        </div>
+
+        <div class="contact-block">
+          <div class="c-icon"><i class="fa fa-envelope"></i></div>
+          <div class="c-divider"></div>
+          <div class="c-text">
+            <strong>Email Us</strong>
+            <span>info@zealeffect.co.za</span>
+          </div>
+        </div>
+
+        <div class="contact-block">
+          <div class="c-icon"><i class="fa fa-map-marker-alt"></i></div>
+          <div class="c-divider"></div>
+          <div class="c-text">
+            <strong>Address</strong>
+            <span>Tzaneen, LIMPOPO</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Copyright -->
+      <div class="footer-copy">
+        &copy; ZEAL EFFECT 2026 All rights reserved
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- FLOATING CHAT BUTTON -->
+  <div class="chat-btn" title="Chat with us">
+    <i class="fa fa-comment"></i>
+  </div>
+
+  <!-- Custom JavaScript (loaded last) -->
+  <script src="script.js"></script>
+
+</body>
+</html>
